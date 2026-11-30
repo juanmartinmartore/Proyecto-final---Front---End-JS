@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto — Alas de Mártir. Escribinos para consultas sobre tallas, envíos o pedidos especiales de indumentaria urbana.">
+  <meta name="keywords" content="Alas de Mártir, contacto, indumentaria urbana, streetwear, consultas">
+  <meta name="author" content="Alas de Mártir">
+  <title>Contacto | Alas de Mártir</title>
+
+  <!-- Google Fonts: mismo stack tipográfico que index.html -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos globales (ruta relativa desde pages/ hacia css/) -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN (idéntico al de index.html, con rutas relativas ajustadas) -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="../index.html" class="brand" aria-label="Volver al inicio de Alas de Mártir">
+        <img src="../assets/logo-alas-de-martir.svg" alt="Logo de Alas de Mártir" class="brand-logo" width="40" height="40">
+        <span class="brand-name">ALAS DE MÁRTIR</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="../index.html#productos" class="nav-link">Catálogo</a></li>
+          <li><a href="../index.html#lookbook" class="nav-link">Lookbook</a></li>
+          <li><a href="../index.html#resenas" class="nav-link">Reseñas</a></li>
+          <li><a href="contacto.html" class="nav-link active" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="../index.html#productos" class="btn-secondary" style="font-size: 0.9rem; padding: 0.55rem 1rem;">
+        🛒 Ir al Catálogo
+      </a>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <section class="contacto-section">
+      <div class="container">
+
+        <header class="section-header">
+          <h1 class="section-title">Contacto</h1>
+          <p class="section-subtitle">¿Consultas sobre tallas, envíos o pedidos? Escribinos.</p>
+        </header>
+
+        <div class="contacto-wrapper">
+
+          <!-- FORMULARIO DE CONTACTO CON FORMSPREE -->
+          <!-- ⚠️ Reemplazá YOUR_ENDPOINT con tu ID real de Formspree (ver instrucciones abajo) -->
+          <form
+            id="contact-form"
+            class="contacto-form"
+            action="https://formspree.io/f/xdegrkpr"
+            method="POST"
+            novalidate
+            aria-label="Formulario de contacto de Alas de Mártir"
+          >
+
+            <div class="form-group">
+              <label for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Ej: Juan Martínez"
+                autocomplete="name"
+                aria-required="true"
+                aria-describedby="nombre-error"
+              >
+              <span id="nombre-error" class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Ej: juan@gmail.com"
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="email-error"
+              >
+              <span id="email-error" class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="5"
+                placeholder="Escribí tu consulta sobre tallas, envíos, formas de pago o pedidos especiales..."
+                aria-required="true"
+                aria-describedby="mensaje-error"
+              ></textarea>
+              <span id="mensaje-error" class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Estado del formulario (enviando / éxito / error de red) -->
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+
+            <button type="submit" class="btn-primary" id="submit-btn" style="width: 100%; padding: 1rem;">
+              Enviar mensaje
+            </button>
+
+          </form>
+
+          <!-- INFO ADICIONAL DE CONTACTO -->
+          <div class="contacto-info">
+            <div class="contacto-info-item">
+              <span aria-hidden="true">📦</span>
+              <div>
+                <strong>Envíos</strong>
+                <p>A todo el país mediante Correo Argentino y OCA. Tiempo estimado: 3 a 7 días hábiles.</p>
+              </div>
+            </div>
+            <div class="contacto-info-item">
+              <span aria-hidden="true">↩️</span>
+              <div>
+                <strong>Cambios y devoluciones</strong>
+                <p>Hasta 10 días de recibido el paquete. La prenda debe estar sin uso y con etiqueta.</p>
+              </div>
+            </div>
+            <div class="contacto-info-item">
+              <span aria-hidden="true">⏰</span>
+              <div>
+                <strong>Tiempo de respuesta</strong>
+                <p>Respondemos dentro de las 24–48 hs hábiles.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (idéntico al de index.html) -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <p class="footer-title">ALAS DE MÁRTIR</p>
+        <p class="footer-copy">&copy; 2026 Alas de Mártir — Indumentaria Urbana. Todos los derechos reservados.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html#inicio">Inicio</a></li>
+        <li><a href="../index.html#productos">Catálogo</a></li>
+        <li><a href="../index.html#lookbook">Lookbook</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Validación JS del formulario (sin librerías externas) -->
+  <script>
+    const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const formStatus = document.getElementById('form-status');
+
+    // --- VALIDACIÓN EN TIEMPO REAL ---
+    ['nombre', 'email', 'mensaje'].forEach(id => {
+      document.getElementById(id).addEventListener('blur', () => validarCampo(id));
+      document.getElementById(id).addEventListener('input', () => limpiarError(id));
+    });
+
+    // --- ENVÍO DEL FORMULARIO ---
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault(); // Evitar el envío nativo del formulario
+
+      const valido = validarTodos();
+      if (!valido) return;
+
+      // Estado de carga
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando...';
+      formStatus.textContent = '';
+      formStatus.style.color = '';
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          // Éxito: limpiar formulario y mostrar confirmación
+          form.reset();
+          formStatus.textContent = '✓ ¡Mensaje enviado! Te respondemos en las próximas 24 hs.';
+          formStatus.style.color = 'var(--success)';
+          submitBtn.textContent = 'Mensaje enviado ✓';
+        } else {
+          throw new Error('Error en la respuesta del servidor');
+        }
+
+      } catch (error) {
+        formStatus.textContent = '⚠️ Hubo un error al enviar. Intentá de nuevo en unos minutos.';
+        formStatus.style.color = 'var(--danger)';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Enviar mensaje';
+      }
+    });
+
+    // --- FUNCIONES DE VALIDACIÓN ---
+
+    /**
+     * Valida un campo individual y muestra/oculta su error.
+     * @param {string} id - ID del campo a validar
+     * @returns {boolean}
+     */
+    function validarCampo(id) {
+      const campo = document.getElementById(id);
+      const errorEl = document.getElementById(`${id}-error`);
+      let mensaje = '';
+
+      const valor = campo.value.trim();
+
+      if (id === 'nombre') {
+        if (!valor) {
+          mensaje = 'El nombre es obligatorio.';
+        } else if (valor.length < 2) {
+          mensaje = 'El nombre debe tener al menos 2 caracteres.';
+        }
+      }
+
+      if (id === 'email') {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!valor) {
+          mensaje = 'El correo electrónico es obligatorio.';
+        } else if (!emailRegex.test(valor)) {
+          mensaje = 'Ingresá un correo electrónico válido (ej: juan@gmail.com).';
+        }
+      }
+
+      if (id === 'mensaje') {
+        if (!valor) {
+          mensaje = 'El mensaje es obligatorio.';
+        } else if (valor.length < 10) {
+          mensaje = 'El mensaje debe tener al menos 10 caracteres.';
+        }
+      }
+
+      errorEl.textContent = mensaje;
+      campo.style.borderColor = mensaje ? 'var(--danger)' : (valor ? 'var(--success)' : '');
+      return !mensaje;
+    }
+
+    function limpiarError(id) {
+      const errorEl = document.getElementById(`${id}-error`);
+      if (errorEl.textContent) {
+        validarCampo(id);
+      }
+    }
+
+    function validarTodos() {
+      const camposValidos = ['nombre', 'email', 'mensaje'].map(id => validarCampo(id));
+      return camposValidos.every(Boolean);
+    }
+  </script>
+
+</body>
+</html>

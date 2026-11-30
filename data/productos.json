@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Musculosa Boxy 'Athletics' Verde",
+    "categoria": "Musculosas",
+    "precio": 26500,
+    "imagen": "assets/athletics-verde-frente.jpg",
+    "imagenEspalda": "assets/athletics-verde-espalda.jpg",
+    "descripcion": "Musculosa corte boxy fit en algodón peinado verde botella. Estampa frontal minimalista y espalda 'Athletics 1998 Training Camp'."
+  },
+  {
+    "id": 2,
+    "nombre": "Remera Oversize 'Amsterdam' Chocolate",
+    "categoria": "Remeras",
+    "precio": 31000,
+    "imagen": "assets/amsterdam-frente.jpg",
+    "imagenEspalda": "assets/amsterdam-espalda.jpg",
+    "descripcion": "Remera oversize de algodón jersey 24/1 en tono marrón chocolate. Cuello rib grueso y doble estampa frente y espalda."
+  },
+  {
+    "id": 3,
+    "nombre": "Remera Boxy 'God' Arena",
+    "categoria": "Remeras",
+    "precio": 32500,
+    "imagen": "assets/god-arena-frente.jpg",
+    "imagenEspalda": "assets/god-arena-espalda.jpg",
+    "descripcion": "Corte boxy raglan en tono arena lavado. Detalle frontal sutil y macro estampa trasera 'God Is The Reason Why'."
+  },
+  {
+    "id": 4,
+    "nombre": "Remera Boxy 'God' Negra",
+    "categoria": "Remeras",
+    "precio": 32500,
+    "imagen": "assets/god-negra.jpg",
+    "imagenEspalda": "assets/god-negra.jpg",
+    "descripcion": "Edición negro profundo de nuestra línea signature 'God'. Tela pesada de caída estructurada y cuello alto rib."
+  },
+  {
+    "id": 5,
+    "nombre": "Remera Oversize 'Russell' Navy",
+    "categoria": "Remeras",
+    "precio": 31000,
+    "imagen": "assets/russell-frente.jpg",
+    "imagenEspalda": "assets/russell-espalda.jpg",
+    "descripcion": "Remera oversize azul marino lavado de inspiración universitaria urbana, con estampa tipográfica curva en pecho y espalda."
+  },
+  {
+    "id": 6,
+    "nombre": "Pack Duo 'God Is The Reason Why'",
+    "categoria": "Packs",
+    "precio": 58000,
+    "imagen": "assets/god-arena-espalda.jpg",
+    "imagenEspalda": "assets/god-negra.jpg",
+    "descripcion": "Combo lanzamiento con las dos variantes de la cápsula 'God' (Arena + Negra) en corte boxy fit de algodón pesado."
+  }
+]

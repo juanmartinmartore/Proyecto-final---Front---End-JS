@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alas de Mártir - Tienda oficial de indumentaria urbana y streetwear. Remeras oversize, musculosas boxy fit y cápsulas de edición limitada.">
+  <meta name="keywords" content="Alas de Mártir, ropa urbana, streetwear, oversize, boxy fit, indumentaria argentina">
+  <meta name="author" content="Alas de Mártir">
+  <title>Alas de Mártir | Indumentaria Urbana</title>
+
+  <!-- Google Fonts: Bebas Neue para títulos urbanos + Inter para lectura -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos globales (ruta relativa compatible con GitHub Pages) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="brand" aria-label="Ir al inicio de Alas de Mártir">
+        <img src="assets/logo-alas-de-martir.svg" alt="Logo de Alas de Mártir" class="brand-logo" width="40" height="40">
+        <span class="brand-name">ALAS DE MÁRTIR</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#productos" class="nav-link">Catálogo</a></li>
+          <li><a href="#lookbook" class="nav-link">Lookbook</a></li>
+          <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+          <li><a href="pages/contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="cart-btn" class="cart-toggle-btn" aria-label="Abrir carrito de compras" aria-expanded="false" aria-controls="cart-modal">
+        <span aria-hidden="true">🛒</span>
+        <span class="cart-btn-label">Carrito</span>
+        <span id="cart-count" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <!-- HERO / INICIO -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-tag">DROP 01 // COLECCIÓN STREETWEAR</p>
+          <h1 class="hero-title">VESTÍ LA CALLE CON IDENTIDAD</h1>
+          <p class="hero-subtitle">
+            Prendas boxy fit y oversize confeccionadas en algodón pesado. Diseños creados para destacar en cada detalle, frente y espalda.
+          </p>
+          <div class="hero-actions">
+            <a href="#productos" class="btn-primary">Explorar Catálogo</a>
+            <a href="#lookbook" class="btn-secondary">Ver Lookbook</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/amsterdam-frente.jpg" alt="Modelo vistiendo remera oversize Amsterdam marrón chocolate de Alas de Mártir" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO DE PRODUCTOS (Se renderiza dinámicamente con Fetch API en Fase 3) -->
+    <section id="productos" class="productos-section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Catálogo</h2>
+          <p class="section-subtitle">Prendas reales de nuestro último shooting · Precios en ARS</p>
+        </header>
+
+        <!-- Mensaje de estado para carga o errores -->
+        <p id="productos-estado" class="estado-mensaje" aria-live="polite">Cargando catálogo de Alas de Mártir...</p>
+
+        <!-- Contenedor Flexbox donde script.js inyectará las cards -->
+        <div id="productos-container" class="productos-flex"></div>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK MULTIMEDIA (Video oficial del shooting) -->
+    <section id="lookbook" class="lookbook-section">
+      <div class="container lookbook-grid">
+        <div class="lookbook-info">
+          <p class="hero-tag">EDITORIAL // EN MOVIMIENTO</p>
+          <h2 class="section-title">Shooting Capsule 01</h2>
+          <p class="lookbook-text">
+            Mirá cómo cae el corte boxy fit de nuestra musculosa <strong>Athletics Verde Botella</strong> en exteriores. Textiles respirables con estructura firme y estampas de alta resistencia.
+          </p>
+          <a href="#productos" class="btn-primary">Comprar la cápsula</a>
+        </div>
+        <div class="lookbook-media">
+          <video class="lookbook-video" controls muted loop playsinline poster="assets/athletics-verde-frente.jpg" aria-label="Video editorial mostrando la musculosa Athletics verde de Alas de Mártir">
+            <source src="assets/musculosa-athletics.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS / TESTIMONIOS (Maquetado con CSS Grid) -->
+    <section id="resenas" class="resenas-section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Comunidad</h2>
+          <p class="section-subtitle">Lo que opinan quienes ya visten Alas de Mártir</p>
+        </header>
+
+        <div class="resenas-grid">
+          <article class="resena-card">
+            <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote class="resena-texto">
+              "El calce boxy de la remera God Arena es increíble. La tela tiene un peso espectacular y la estampa de la espalda se roba todas las miradas."
+            </blockquote>
+            <footer class="resena-autor">— Mateo G., Palermo CABA</footer>
+          </article>
+
+          <article class="resena-card">
+            <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote class="resena-texto">
+              "Compré la Amsterdam chocolate y la Russell navy. El cuello rib grueso no cede con los lavados y el oversize cae perfecto."
+            </blockquote>
+            <footer class="resena-autor">— Valentina R., Nueva Córdoba</footer>
+          </article>
+
+          <article class="resena-card">
+            <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote class="resena-texto">
+              "La musculosa Athletics verde tiene una caída única en los hombros. Llegó en 48 horas y la atención por contacto fue de diez."
+            </blockquote>
+            <footer class="resena-autor">— Lucas M., Rosario</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- OVERLAY Y CARRITO LATERAL / MODAL (Lógica en Fase 4) -->
+  <div id="cart-overlay" class="cart-overlay" hidden></div>
+
+  <aside id="cart-modal" class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-modal-header">
+      <h2 id="cart-title">Tu Carrito</h2>
+      <button type="button" id="close-cart" class="close-cart-btn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="cart-modal-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <p id="cart-feedback" class="cart-feedback" aria-live="polite"></p>
+      <div class="cart-actions">
+        <button type="button" id="clear-cart" class="btn-secondary">Vaciar carrito</button>
+        <button type="button" id="checkout-btn" class="btn-primary">Finalizar compra</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <p class="footer-title">ALAS DE MÁRTIR</p>
+        <p class="footer-copy">&copy; 2026 Alas de Mártir — Indumentaria Urbana. Todos los derechos reservados.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Catálogo</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script principal con defer -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
