@@ -2,7 +2,7 @@
 
 > Proyecto Final del curso **Front-End JS** · Talento Tech · 2C 2026
 
-[![Sitio en GitHub Pages](https://img.shields.io/badge/Ver%20Sitio-GitHub%20Pages-black?style=for-the-badge&logo=github)](https://juanmartinmartore.github.io/Proyecto-final---Front---End-JS/)
+[![Sitio en GitHub Pages](https://docs.github.com/es/pages)](https://juanmartinmartore.github.io/Proyecto-final---Front---End-JS/)
 
 ---
 
